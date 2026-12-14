@@ -1,0 +1,128 @@
+{
+ "id": "2026-12",
+ "title": "The Hornet Tech Review",
+ "issue": "December 2026",
+ "subtitle": "2026 Year in Review",
+ "pageWidth": 1200,
+ "pageHeight": 1553,
+ "pages": [
+  {
+   "src": "pages/p01.webp",
+   "label": "Page 1",
+   "alt": "Page 1 of 23, Cover. The Hornet Tech Review, December 2026, 2026 Year in Review."
+  },
+  {
+   "src": "pages/p02.webp",
+   "label": "Page 2",
+   "alt": "Page 2 of 23, Contents."
+  },
+  {
+   "src": "pages/p03.webp",
+   "label": "Page 3",
+   "alt": "Page 3 of 23, Welcome."
+  },
+  {
+   "src": "pages/p04.webp",
+   "label": "Page 4",
+   "alt": "Page 4 of 23, Feature."
+  },
+  {
+   "src": "pages/p05.webp",
+   "label": "Page 5",
+   "alt": "Page 5 of 23, Feature."
+  },
+  {
+   "src": "pages/p06.webp",
+   "label": "Page 6",
+   "alt": "Page 6 of 23, Feature."
+  },
+  {
+   "src": "pages/p07.webp",
+   "label": "Page 7",
+   "alt": "Page 7 of 23, By the Numbers."
+  },
+  {
+   "src": "pages/p08.webp",
+   "label": "Page 8",
+   "alt": "Page 8 of 23, November 2026."
+  },
+  {
+   "src": "pages/p09.webp",
+   "label": "Page 9",
+   "alt": "Page 9 of 23, 2026 Highlights."
+  },
+  {
+   "src": "pages/p10.webp",
+   "label": "Page 10",
+   "alt": "Page 10 of 23, Security Spotlight."
+  },
+  {
+   "src": "pages/p11.webp",
+   "label": "Page 11",
+   "alt": "Page 11 of 23, Best Practices."
+  },
+  {
+   "src": "pages/p12.webp",
+   "label": "Page 12",
+   "alt": "Page 12 of 23, Personal Safety."
+  },
+  {
+   "src": "pages/p13.webp",
+   "label": "Page 13",
+   "alt": "Page 13 of 23, Consumer Safety."
+  },
+  {
+   "src": "pages/p14.webp",
+   "label": "Page 14",
+   "alt": "Page 14 of 23, Deepfakes."
+  },
+  {
+   "src": "pages/p15.webp",
+   "label": "Page 15",
+   "alt": "Page 15 of 23, What's New."
+  },
+  {
+   "src": "pages/p16.webp",
+   "label": "Page 16",
+   "alt": "Page 16 of 23, New This Year."
+  },
+  {
+   "src": "pages/p17.webp",
+   "label": "Page 17",
+   "alt": "Page 17 of 23, Outages."
+  },
+  {
+   "src": "pages/p18.webp",
+   "label": "Page 18",
+   "alt": "Page 18 of 23, Outages."
+  },
+  {
+   "src": "pages/p19.webp",
+   "label": "Page 19",
+   "alt": "Page 19 of 23, Meet the Team."
+  },
+  {
+   "src": "pages/p20.webp",
+   "label": "Page 20",
+   "alt": "Page 20 of 23, Shoutouts."
+  },
+  {
+   "src": "pages/p21.webp",
+   "label": "Page 21",
+   "alt": "Page 21 of 23, Shoutouts."
+  },
+  {
+   "src": "pages/p22.webp",
+   "label": "Page 22",
+   "alt": "Page 22 of 23, Shoutouts."
+  },
+  {
+   "src": "pages/p23.webp",
+   "label": "Page 23",
+   "alt": "Page 23 of 23, Get Help."
+  }
+ ],
+ "pdfUrl": "https://morris2.sharepoint.com/:b:/s/HornetTechReview/IQAW2w_nllW1T5NY2PT0O-yhAbP4J9tzRChEeCLma3DhuHM?e=Boti9n",
+ "pdfLabel": "Full issue (Morris login)",
+ "a11yLabel": "View accessible version (Morris login)"
+}

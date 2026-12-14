@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hornet Tech Review · All issues</title>
+<link rel="stylesheet" href="assets/flipbook.css">
+</head>
+<body class="index">
+<header class="top"><div class="brand"><span class="gold">THE HORNET TECH REVIEW</span> <span class="issue">Morris College Information Technology</span></div></header>
+<main>
+  <h1>Past issues</h1>
+  <p class="lead">Choose an issue to open it like a book. The full issue PDF is available to Morris College sign-in users.</p>
+  <div class="grid" id="grid"></div>
+</main>
+<script>
+fetch('issues/issues.json').then(function (r) { return r.json(); }).then(function (d) {
+  var g = document.getElementById('grid');
+  d.issues.forEach(function (it) {
+    var a = document.createElement('a'); a.className = 'card'; a.href = 'reader.html?issue=' + encodeURIComponent(it.id);
+    var img = document.createElement('img'); img.src = it.cover; img.alt = 'Cover of the ' + it.issue + ' issue'; img.loading = 'lazy';
+    var h = document.createElement('h2'); h.textContent = it.issue;
+    var p = document.createElement('p'); p.textContent = it.subtitle || '';
+    a.appendChild(img); a.appendChild(h); a.appendChild(p);
+    if (it.draft) { var s = document.createElement('span'); s.className = 'draft'; s.textContent = 'DRAFT'; a.appendChild(s); }
+    g.appendChild(a);
+  });
+});
+</script>
+</body>
+</html>

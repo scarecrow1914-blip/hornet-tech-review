@@ -1,0 +1,21 @@
+{
+ "navigationFallback": {
+  "rewrite": "/index.html",
+  "exclude": [
+   "/issues/*",
+   "/assets/*",
+   "/vendor/*",
+   "*.pdf",
+   "*.webp",
+   "*.json"
+  ]
+ },
+ "globalHeaders": {
+  "Content-Security-Policy": "frame-ancestors 'self' https://morris2.sharepoint.com https://*.sharepoint.com",
+  "X-Content-Type-Options": "nosniff",
+  "Referrer-Policy": "strict-origin-when-cross-origin"
+ },
+ "mimeTypes": {
+  ".webp": "image/webp"
+ }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hornet Tech Review · Flipbook</title>
+<link rel="stylesheet" href="assets/flipbook.css">
+</head>
+<body>
+<a class="skip" href="#pdf-link">Skip to the full issue (accessible version)</a>
+<header class="top">
+  <div class="brand"><span class="gold">THE HORNET TECH REVIEW</span> <span id="issue-name" class="issue"></span></div>
+  <nav class="tools" aria-label="Issue tools">
+    <a class="btn" href="index.html">All issues</a>
+    <a class="btn" id="pdf-link" href="#" target="_blank" rel="noopener">Full issue (Morris login)</a>
+    <a class="btn ghost" id="a11y-link" href="#" target="_blank" rel="noopener">View accessible version (Morris login)</a>
+    <button class="btn" id="fs-btn" type="button" aria-pressed="false">Fullscreen</button>
+  </nav>
+</header>
+
+<main class="stage" id="stage">
+  <button class="arrow prev" id="prev" type="button" aria-label="Previous page">&#10094;</button>
+  <div class="bookwrap" id="bookwrap">
+    <div id="book" aria-hidden="true"></div>
+  </div>
+  <button class="arrow next" id="next" type="button" aria-label="Next page">&#10095;</button>
+</main>
+
+<footer class="bottom">
+  <div class="counter" id="counter" role="status" aria-live="polite">Loading…</div>
+  <div class="hint">Use the arrows, your keyboard &larr; &rarr;, or swipe to turn pages.</div>
+</footer>
+
+<!-- Text alternative for screen readers: each page's description -->
+<section class="sr-only" aria-label="Page descriptions">
+  <ol id="page-text"></ol>
+</section>
+<p class="err" id="err" hidden></p>
+
+<script src="vendor/page-flip.browser.js"></script>
+<script src="assets/flipbook.js"></script>
+</body>
+</html>
