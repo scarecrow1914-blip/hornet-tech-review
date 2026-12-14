@@ -25,6 +25,7 @@
     var dl = document.getElementById('pdf-link'); dl.href = pdf;
     if (issue.pdfUrl) { dl.removeAttribute('download'); dl.target = '_blank'; dl.rel = 'noopener'; dl.textContent = issue.pdfLabel || 'Full issue'; }
     else { dl.setAttribute('download', issue.pdf); }
+    var fn = document.getElementById('full-issue-note'); if (fn && issue.pdfUrl) fn.href = issue.pdfUrl;
     var al = document.getElementById('a11y-link'); al.href = pdf;
     if (issue.pdfUrl && issue.a11yLabel) al.textContent = issue.a11yLabel;
 

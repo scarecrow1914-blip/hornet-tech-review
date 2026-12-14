@@ -41,3 +41,9 @@ body.index{overflow:auto;display:block}
 .card h2{font-size:18px;margin:10px 0 2px;color:#fbc329}
 .card p{margin:0;font-size:14px}
 .card .draft{display:inline-block;margin-top:6px;font-size:11px;font-weight:800;letter-spacing:.1em;background:#fbc329;color:#0f1319;padding:2px 6px;border-radius:3px}
+
+/* public-version note */
+.pubnote{flex:0 0 auto;background:#fbc329;color:#16204a;text-align:center;font-size:13.5px;line-height:1.35;font-weight:600;padding:5px 14px;border-bottom:2px solid #1d2e70}
+.pubnote a{color:#16204a;font-weight:800;text-decoration:underline}
+.pubnote a:focus-visible{outline:3px solid #273c8f;outline-offset:2px}
+@media (max-width:640px){.pubnote{font-size:12px;padding:4px 10px}}
